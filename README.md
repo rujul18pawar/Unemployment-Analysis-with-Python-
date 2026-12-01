@@ -43,5 +43,5 @@ Rujul Pawar
 GitHub: https://github.com/rujul18pawar
 ## Project Screenshot
 
-![Participation Rate Analysis](Screenshot 2026-03-31 234741.png)
+![Participation Rate Analysis](Screenshot%202026-03-31%20234741.png)
 
