@@ -41,3 +41,7 @@ The project includes a CSV dataset named `participation_rates.csv`.
 Rujul Pawar
 
 GitHub: https://github.com/rujul18pawar
+## Project Screenshot
+
+![Participation Rate Analysis](Screenshot 2026-03-31 234741.png)
+
